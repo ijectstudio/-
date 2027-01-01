@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# GitHub Pages project sites are hosted under /-/; submit the sitemap
+# directly in Google Search Console at /-/sitemap.xml.
